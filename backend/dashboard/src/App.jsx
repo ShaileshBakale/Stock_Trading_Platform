@@ -1,7 +1,14 @@
+// App.jsx
 import React from "react";
+import { Routes, Route } from "react-router-dom";
+import Home from "./components/Home";
 
-const Apps = () => {
-  return <h1>Apps</h1>;
+const App = () => {
+  return (
+    <Routes>
+      <Route path="/*" element={<Home />} />
+    </Routes>
+  );
 };
 
-export default Apps;
+export default App;

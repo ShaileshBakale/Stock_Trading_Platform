@@ -3,6 +3,7 @@ import React from "react";
 const WatchList = () => {
   return (
     <div className="watchlist-container">
+      {/* <img src="logo.png" /> */}
       <div className="search-container">
         <input
           type="text"
