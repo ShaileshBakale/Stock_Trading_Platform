@@ -7,7 +7,7 @@ const Menu = () => {
   const [isProfileDropdown, setIsProfileDropdown] = useState(false);
 
   const handleMenuClick = (index) => {
-    selectedMenu(index);
+    setSelectedMenu(index);
   };
 
   const handleProfileClick = (index) => {
