@@ -731,6 +731,12 @@ hr {
   text-align: center;
   margin-right: 8px;
   cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+
 }
 
 .buy {
@@ -755,8 +761,10 @@ hr {
 }
 
 .icon {
-  transform: scale(0.7);
-  color: rgb(65, 65, 65);
+  /* transform: scale(0.7); */
+  font-size: 1rem;   
+  /* color: rgb(65, 65, 65); */
+  color: "red";
 }
 
 .watchlist-number {
@@ -843,3 +851,19 @@ hr {
 }
 
 
+/* FORCE MUI ICON SIZE */
+.actions svg {
+  font-size: 0.85rem !important;
+  color: rgb(65, 65, 65) !important;
+}
+
+.actions button {
+  width: 40px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 5px;
+  margin-right: 3px;
+}
